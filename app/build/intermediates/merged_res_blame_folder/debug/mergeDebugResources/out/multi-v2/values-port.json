@@ -4,7 +4,11 @@
             "outputFile": "com.paja.perpustakaan.app-mergeDebugResources-33:/values-port/values-port.xml",
             "map": [
                 {
+<<<<<<< HEAD
                     "source": "C:\\Users\\Hype AMD\\.gradle\\caches\\9.3.0\\transforms\\ef9a1cce75de41ea594768ed6350ee4a\\workspace\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
+=======
+                    "source": "C:\\Users\\adipu\\.gradle\\caches\\9.3.0\\transforms\\ef9a1cce75de41ea594768ed6350ee4a\\workspace\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
+>>>>>>> 2d4ef90c835ee610659157f6535a77025559de20
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

@@ -4,7 +4,11 @@
             "outputFile": "com.paja.perpustakaan.app-mergeDebugResources-33:/values-en-rCA/values-en-rCA.xml",
             "map": [
                 {
+<<<<<<< HEAD
                     "source": "C:\\Users\\Hype AMD\\.gradle\\caches\\9.3.0\\transforms\\0c8635a6eb77076c5a9e4fec673c0874\\workspace\\transformed\\core-1.15.0\\res\\values-en-rCA\\values-en-rCA.xml",
+=======
+                    "source": "C:\\Users\\adipu\\.gradle\\caches\\9.3.0\\transforms\\0c8635a6eb77076c5a9e4fec673c0874\\workspace\\transformed\\core-1.15.0\\res\\values-en-rCA\\values-en-rCA.xml",
+>>>>>>> 2d4ef90c835ee610659157f6535a77025559de20
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -21,7 +25,11 @@
                     }
                 },
                 {
+<<<<<<< HEAD
                     "source": "C:\\Users\\Hype AMD\\.gradle\\caches\\9.3.0\\transforms\\ef9a1cce75de41ea594768ed6350ee4a\\workspace\\transformed\\appcompat-1.7.0\\res\\values-en-rCA\\values-en-rCA.xml",
+=======
+                    "source": "C:\\Users\\adipu\\.gradle\\caches\\9.3.0\\transforms\\ef9a1cce75de41ea594768ed6350ee4a\\workspace\\transformed\\appcompat-1.7.0\\res\\values-en-rCA\\values-en-rCA.xml",
+>>>>>>> 2d4ef90c835ee610659157f6535a77025559de20
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
