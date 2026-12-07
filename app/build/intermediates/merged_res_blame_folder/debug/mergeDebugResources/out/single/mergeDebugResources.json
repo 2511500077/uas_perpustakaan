@@ -1,18 +1,14 @@
 [
     {
-        "merged": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-debug-35:\\layout_item_buku.xml.flat",
-        "source": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-main-37:\\layout\\item_buku.xml"
+        "merged": "com.paja.perpustakaan.app-debug-35:/layout_activity_form_buku.xml.flat",
+        "source": "com.paja.perpustakaan.app-main-37:/layout/activity_form_buku.xml"
     },
     {
         "merged": "com.paja.perpustakaan.app-debug-35:/layout_activity_main.xml.flat",
         "source": "com.paja.perpustakaan.app-main-37:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-debug-35:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-main-37:\\layout\\activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-debug-35:\\layout_activity_form_buku.xml.flat",
-        "source": "C:\\Users\\julio\\.gradle\\daemon\\9.3.0\\com.paja.perpustakaan.app-main-37:\\layout\\activity_form_buku.xml"
+        "merged": "com.paja.perpustakaan.app-debug-35:/layout_item_buku.xml.flat",
+        "source": "com.paja.perpustakaan.app-main-37:/layout/item_buku.xml"
     }
 ]
