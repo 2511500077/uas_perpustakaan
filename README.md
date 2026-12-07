@@ -2,12 +2,12 @@
 
 ## Identitas Kelompok
 
-| No. | Nama Anggota | NIM | TUGAS ANGGOTA |
+| No. | Nama Anggota | NIM | 
 |---|---|---|
-| 1 | Julio Putrawan | 2511500076 |  |
-| 2 | Ade Putra | 2511500078 |   |
-| 3 | Afdal | 2511500077 |   |
-| 4 | Panji | 2511500074 |   |
+| 1 | Julio Putrawan | 2511500076 |
+| 2 | Ade Putra | 2511500078 |
+| 3 | Afdal | 2511500077 |
+| 4 | Panji | 2511500074 |
 
 ## 1. Deskripsi Project
 Aplikasi Perpustakaan PAJA merupakan aplikasi Android yang digunakan untuk mengelola data buku perpustakaan. Aplikasi ini terhubung dengan REST API berbasis PHP dan MySQL untuk melakukan pengelolaan data secara langsung melalui perangkat Android.
