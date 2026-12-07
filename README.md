@@ -1,57 +1,106 @@
 # Aplikasi Android Perpustakaan — Kelompok PAJA
 
-## Identitas
-- Nama tema: Perpustakaan
-- Kelompok: PAJA
-- Package / namespace / applicationId: `com.paja.perpustakaan`
+## Identitas Kelompok
 
-## Endpoint Android
-- Endpoint utama: `api/buku.php`
-- Operasi: GET list, GET detail, GET search, POST, PUT, DELETE.
+| No. | Nama Anggota | NIM |
+|---|---|---|
+| 1 | Julio Putrawan | 2511500076 |
+| 2 | Ade Putra | 2511500078 |
+| 3 | Afdal | 2511500077 |
+| 4 | Panji | 2511500074 |
 
-## Mapping field
-| Peran | Field |
+## 1. Deskripsi Project
+Aplikasi Perpustakaan PAJA merupakan aplikasi Android yang digunakan untuk mengelola data buku perpustakaan. Aplikasi ini terhubung dengan REST API berbasis PHP dan MySQL untuk melakukan pengelolaan data secara langsung melalui perangkat Android.
+
+Fitur utama:
+- Menampilkan daftar buku.
+- Mencari data buku.
+- Melihat detail buku.
+- Menambahkan data buku.
+- Mengubah data buku.
+- Menghapus data buku.
+
+## 2. Teknologi yang Digunakan
+- Kotlin
+- Android Studio
+- PHP
+- MySQL
+- Retrofit
+- Gson
+- RecyclerView
+
+## 3. Link Repository
+**Repository Android:**  
+https://github.com/2511500077/uas_perpustakaan
+
+**Repository API Backend:**  
+https://github.com/2511500077/uts_perpustakaan
+
+## 4. Konfigurasi BASE_URL
+
+BASE_URL yang digunakan pada aplikasi Android:
+
+```kotlin
+http://10.0.2.2/uts_perpustakaan/api/
+```
+
+Alamat `10.0.2.2` digunakan agar emulator Android dapat mengakses server lokal Laragon pada komputer.
+
+Jika aplikasi dijalankan menggunakan HP fisik, alamat tersebut perlu diganti dengan IP lokal komputer yang menjalankan Laragon.
+
+## 5. Mapping Field API
+
+Mapping data buku yang digunakan pada aplikasi:
+
+| Field API | Keterangan |
 |---|---|
-| Field utama | `judul` |
-| Field unik | `kode_buku` |
-| Field FK | Tidak ada pada tabel `buku`; relasi FK backend terdapat pada tabel `peminjaman` (`anggota_id` dan `buku_id`). |
+| id | ID buku |
+| kode_buku | Kode unik buku |
+| judul | Judul buku |
+| pengarang | Nama pengarang |
+| tahun_terbit | Tahun terbit buku |
+| stok | Jumlah stok buku |
 
-## BASE_URL
-Default untuk emulator Android Studio:
-`http://10.0.2.2/uts_perpustakaan/api/`
+## 6. Endpoint API
 
-Jika menggunakan HP fisik, ubah BASE_URL pada `ApiClient.kt` menjadi IP LAN laptop, pastikan HP dan laptop berada pada jaringan yang sama, serta firewall mengizinkan akses web server.
+Endpoint utama yang digunakan:
 
-## Cara menjalankan
-1. Jalankan Laragon dan pastikan Apache serta MySQL aktif.
-2. Pastikan folder backend berada di `C:\laragon\www\uts_perpustakaan`.
-3. Pastikan endpoint dapat dibuka melalui browser: `http://localhost/uts_perpustakaan/api/buku.php`.
-4. Buka folder project ini melalui Android Studio.
-5. Gunakan JDK 17 dan lakukan Gradle Sync.
-6. Jalankan emulator, lalu Run aplikasi.
-7. Periksa Logcat dengan filter `OkHttp` untuk melihat request dan response API.
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| GET | buku.php | Menampilkan daftar buku |
+| GET | buku.php?id={id} | Melihat detail buku |
+| POST | buku.php | Menambahkan buku |
+| PUT | buku.php?id={id} | Mengubah data buku |
+| DELETE | buku.php?id={id} | Menghapus buku |
 
-## Struktur fitur
-- RecyclerView untuk daftar buku.
-- Search dan Reset.
-- Klik item untuk melihat detail berdasarkan ID.
-- Form terpisah untuk tambah dan edit.
-- Dialog konfirmasi sebelum hapus.
-- Refresh daftar setelah tambah, edit, dan hapus.
-- Pesan error HTTP ditampilkan bersama kode dan message dari errorBody.
+## 7. Cara Menjalankan Aplikasi
 
-## Screenshot wajib
-Simpan bukti UAS di folder `screenshots/` pada root repository Android:
-1. `01-koneksi.png`
-2. `02-list.png`
-3. `03-search-atau-detail.png`
-4. `04-form-tambah.png`
-5. `05-post-201.png`
-6. `06-put-200.png`
-7. `07-delete-200.png`
-8. `08-gagal.png`
+1. Jalankan Laragon pada komputer.
+2. Aktifkan Apache dan MySQL.
+3. Pastikan database `uts_perpustakaan` sudah tersedia.
+4. Letakkan folder backend `uts_perpustakaan` di dalam folder `www` Laragon.
+5. Buka project Android melalui Android Studio.
+6. Pastikan konfigurasi BASE_URL sudah sesuai.
+7. Jalankan aplikasi menggunakan emulator Android.
+8. Aplikasi akan mengambil data buku dari API backend.
 
-Penjelasan kasus gagal: POST dengan `kode_buku` yang sudah digunakan ditolak server dengan HTTP 409 karena `kode_buku` memiliki aturan UNIQUE sehingga tidak boleh duplikat.
+## 8. Pengujian dan Penanganan Error
 
-## Catatan
-Project ini disusun mengikuti struktur dan ketentuan tugas. BASE_URL dan bentuk JSON perlu dicocokkan dengan backend lokal saat pertama kali dijalankan.
+Pengujian dilakukan untuk memastikan setiap fitur CRUD berjalan sesuai dengan fungsi masing-masing.
+
+| HTTP Status | Keterangan |
+|---|---|
+| 200 | Permintaan berhasil, seperti melihat, mengubah, atau menghapus data. |
+| 201 | Data buku berhasil ditambahkan. |
+| 404 | Data buku yang diminta tidak ditemukan. |
+| 409 | Terjadi konflik karena kode buku yang dimasukkan sudah terdaftar di database. |
+
+**Contoh pengujian gagal (409 Conflict):**
+
+Pengujian dilakukan dengan menambahkan buku menggunakan `kode_buku` yang sudah digunakan oleh buku lain. Sistem menolak penyimpanan karena kolom `kode_buku` harus memiliki nilai unik. API kemudian mengembalikan HTTP status `409 Conflict`.
+
+Pengujian ini menunjukkan bahwa sistem dapat mencegah terjadinya data buku dengan kode yang sama.
+
+## 9. Kesimpulan
+
+Aplikasi Perpustakaan PAJA telah diintegrasikan dengan REST API untuk melakukan pengelolaan data buku. Pengujian dilakukan pada fitur menampilkan, mencari, menambahkan, mengubah, dan menghapus data. Penanganan error juga diterapkan untuk memberikan respons ketika data tidak ditemukan atau terjadi duplikasi kode buku.
