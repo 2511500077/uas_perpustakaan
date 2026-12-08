@@ -4,13 +4,10 @@
 
 | No. | Nama Anggota | NIM | Tugas Anggota |
 |---|---|---|---|
-| 1 | Julio Putrawan | 2511500076 | 
-
-Pengembangan aplikasi Android menggunakan Kotlin, RecyclerView, dan implementasi fitur CRUD buku. |
-| 2 | Ade Putra | 2511500078 | Pengembangan REST API menggunakan PHP, meliputi endpoint GET, POST, PUT, dan DELETE. |
-| 3 | Afdal | 2511500077 | Perancangan dan pengelolaan database MySQL, termasuk tabel, relasi, serta validasi data.|
-| 4 | Panji | 2511500074 |Pengujian aplikasi dan API, pemeriksaan respons HTTP, serta penyusunan dokumentasi proyek. |
-
+| 1 | Julio Putrawan | 2511500076 | Pengembangan aplikasi Android dan fitur CRUD buku. |
+| 2 | Ade Putra | 2511500078 | Pembuatan REST API menggunakan PHP. |
+| 3 | Afdal | 2511500077 | Perancangan database MySQL dan relasi tabel. |
+| 4 | Panji | 2511500074 | Pengujian aplikasi, API, dan dokumentasi proyek. |
 ## 1. Deskripsi Project
 Aplikasi Perpustakaan PAJA merupakan aplikasi Android yang digunakan untuk mengelola data buku perpustakaan. Aplikasi ini terhubung dengan REST API berbasis PHP dan MySQL untuk melakukan pengelolaan data secara langsung melalui perangkat Android.
 
