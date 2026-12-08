@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.paja.perpustakaan.app-mergeDebugResources-34:/layout/item_buku.xml",
+        "source": "com.paja.perpustakaan.app-main-37:/layout/item_buku.xml"
+    },
+    {
+        "merged": "com.paja.perpustakaan.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.paja.perpustakaan.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.paja.perpustakaan.app-mergeDebugResources-34:/layout/activity_form_buku.xml",
+        "source": "com.paja.perpustakaan.app-main-37:/layout/activity_form_buku.xml"
+    }
+]

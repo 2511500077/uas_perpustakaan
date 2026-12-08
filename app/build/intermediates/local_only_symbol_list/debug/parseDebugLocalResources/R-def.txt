@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color purple_dark
+color purple_primary
+color white
+id btnBatal
+id btnCari
+id btnEdit
+id btnHapus
+id btnReset
+id btnSimpan
+id btnTambah
+id etJudul
+id etKode
+id etPengarang
+id etSearch
+id etStok
+id etTahun
+id progressBar
+id rvBuku
+id tvEmpty
+id tvFormTitle
+id tvInfo
+id tvJudul
+id tvJumlahBuku
+id tvStok
+layout activity_form_buku
+layout activity_main
+layout item_buku
+string app_name
+style Theme.Perpustakaan

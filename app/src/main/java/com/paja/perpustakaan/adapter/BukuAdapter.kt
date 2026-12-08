@@ -23,16 +23,18 @@ class BukuAdapter(
     inner class BukuViewHolder(private val binding: ItemBukuBinding) :
         RecyclerView.ViewHolder(binding.root) {
 
+
         fun bind(item: Buku) {
             binding.tvJudul.text = item.judul
             binding.tvInfo.text = "Kode: ${item.kodeBuku}"
             binding.tvStok.text =
-                "Pengarang: ${item.pengarang}\nTahun: ${item.tahunTerbit} • Stok: ${item.stok}"
+                "Pengarang: ${item.pengarang}\nTahun: ${item.tahunTerbit} • Stok: ${item.stok}\nAnggota: ${item.namaAnggota}"
 
             binding.root.setOnClickListener { onDetail(item) }
             binding.btnEdit.setOnClickListener { onEdit(item) }
             binding.btnHapus.setOnClickListener { onDelete(item) }
         }
+
 
     }
 
